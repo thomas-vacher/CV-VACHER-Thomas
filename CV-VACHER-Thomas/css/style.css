@@ -51,8 +51,8 @@ header .info {
 header .info nav {
     display: flex;
     flex-wrap: wrap;
-    justify-content: center; /* centre horizontalement */
-    align-content: flex-start; /* gère les lignes */
+    justify-content: center; 
+    align-content: flex-start; 
     gap: 10px 12px;
 }
 
@@ -61,17 +61,17 @@ header .info nav a {
     align-items: center;
     justify-content: center;
     gap: 10px;
-    flex: 1 1 45%; /* 2 par ligne, flexibles */
+    flex: 1 1 45%; 
     text-decoration: none;
     color: #ffffff;
     font-weight: 100;
 }
 
 header .info nav img {
-    width: 16px;        /* taille plus petite */
+    width: 16px;        
     height: 16px;
     object-fit: contain;
-    filter: brightness(0) invert(1); /* icônes blanches */
+    filter: brightness(0) invert(1); 
     border: none !important;
     border-radius: 0 !important;
 }
@@ -153,7 +153,7 @@ aside h2::after {
     width: 92%;
     height: 1px;
     background: rgba(51,51,51,0.1);
-    margin: 10px auto ; /* 10% à gauche + 10% à droite automatiquement */
+    margin: 10px auto ; 
 }
 
 aside ul {
@@ -181,9 +181,9 @@ aside ul li span {
 aside section:nth-of-type(1) ul li,
 aside section:nth-of-type(2) ul li {
     display: flex;
-    justify-content: space-between; /* texte à gauche, étoiles à droite */
+    justify-content: space-between; 
     align-items: center;
-    padding-right: 20px; /* même écart que le texte à gauche */
+    padding-right: 20px; 
 }
 
 aside section:nth-of-type(3) ul li,
@@ -226,7 +226,7 @@ main h2::after {
     width: 92%;
     height: 1px;
     background: rgba(51,51,51,0.1);
-    margin: 10px auto ; /* 10% à gauche + 10% à droite automatiquement */
+    margin: 10px auto ; 
 }
 
 article h3 {
